@@ -1,1 +1,1 @@
-<template>v44.0.10</template>
+<template>v44.0.11</template>
